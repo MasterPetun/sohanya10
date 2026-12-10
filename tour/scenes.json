@@ -1,0 +1,505 @@
+[
+ {
+  "id": "pano11472",
+  "group": "panogroup70",
+  "groupTitle": "Территория",
+  "title": "Вид сверху",
+  "yaw": -154.575,
+  "pitch": -34.65,
+  "links": [
+   {
+    "target": "pano40",
+    "yaw": -148.934017,
+    "pitch": -33.581697
+   }
+  ],
+  "face": 2048
+ },
+ {
+  "id": "pano48",
+  "group": "panogroup70",
+  "groupTitle": "Территория",
+  "title": "Территория 1",
+  "yaw": 10.8,
+  "pitch": 0.225,
+  "links": [
+   {
+    "target": "pano40",
+    "yaw": 32.930274,
+    "pitch": 2.597038
+   },
+   {
+    "target": "pano11472",
+    "yaw": -90.679682,
+    "pitch": 62.008561
+   }
+  ],
+  "face": 2560
+ },
+ {
+  "id": "pano40",
+  "group": "panogroup70",
+  "groupTitle": "Территория",
+  "title": "Территория 2",
+  "yaw": -167.62,
+  "pitch": -0.0,
+  "links": [
+   {
+    "target": "pano39",
+    "yaw": 158.527436,
+    "pitch": -0.447843
+   },
+   {
+    "target": "pano41",
+    "yaw": -159.70752,
+    "pitch": 11.194022
+   },
+   {
+    "target": "pano48",
+    "yaw": 23.751712,
+    "pitch": -4.686484
+   },
+   {
+    "target": "pano11472",
+    "yaw": 53.009634,
+    "pitch": 31.295881
+   }
+  ],
+  "face": 2560
+ },
+ {
+  "id": "pano39",
+  "group": "panogroup70",
+  "groupTitle": "Территория",
+  "title": "Территория 3",
+  "yaw": 95.85,
+  "pitch": -0.0,
+  "links": [
+   {
+    "target": "pano38",
+    "yaw": 101.075399,
+    "pitch": -0.55908
+   },
+   {
+    "target": "pano40",
+    "yaw": 5.398192,
+    "pitch": 0.931681
+   },
+   {
+    "target": "pano41",
+    "yaw": -78.738477,
+    "pitch": 29.254682
+   }
+  ],
+  "face": 2560
+ },
+ {
+  "id": "pano29",
+  "group": "panogroup49",
+  "groupTitle": "Квартира 1",
+  "title": "Гостиная",
+  "yaw": -66.6,
+  "pitch": -0.0,
+  "links": [
+   {
+    "target": "pano28",
+    "yaw": -76.50468,
+    "pitch": -2.049658
+   },
+   {
+    "target": "pano30",
+    "yaw": 123.412685,
+    "pitch": -2.049658
+   }
+  ],
+  "face": 2560
+ },
+ {
+  "id": "pano32",
+  "group": "panogroup49",
+  "groupTitle": "Квартира 1",
+  "title": "Спальня 1",
+  "yaw": 61.88,
+  "pitch": -0.0,
+  "links": [
+   {
+    "target": "pano31",
+    "yaw": 133.836479,
+    "pitch": -6.149157
+   }
+  ],
+  "face": 2560
+ },
+ {
+  "id": "pano34",
+  "group": "panogroup49",
+  "groupTitle": "Квартира 1",
+  "title": "Спальня 2",
+  "yaw": -6.97,
+  "pitch": -0.0,
+  "links": [
+   {
+    "target": "pano33",
+    "yaw": -96.608158,
+    "pitch": -4.658396
+   }
+  ],
+  "face": 2560
+ },
+ {
+  "id": "pano35",
+  "group": "panogroup49",
+  "groupTitle": "Квартира 1",
+  "title": "Кухня/Столовая",
+  "yaw": 2.925,
+  "pitch": -0.0,
+  "links": [
+   {
+    "target": "pano33",
+    "yaw": -88.417797,
+    "pitch": -5.030998
+   }
+  ],
+  "face": 2560
+ },
+ {
+  "id": "pano28",
+  "group": "panogroup49",
+  "groupTitle": "Квартира 1",
+  "title": "Прихожая",
+  "yaw": 36.45,
+  "pitch": -0.0,
+  "links": [
+   {
+    "target": "pano38",
+    "yaw": -84.322804,
+    "pitch": -2.049658
+   },
+   {
+    "target": "pano31",
+    "yaw": 35.180991,
+    "pitch": -3.540419
+   },
+   {
+    "target": "pano29",
+    "yaw": 119.689929,
+    "pitch": -1.677057
+   }
+  ],
+  "face": 2560
+ },
+ {
+  "id": "pano30",
+  "group": "panogroup49",
+  "groupTitle": "Квартира 1",
+  "title": "Терраса",
+  "yaw": 47.48,
+  "pitch": -0.0,
+  "links": [
+   {
+    "target": "pano29",
+    "yaw": -70.175879,
+    "pitch": -2.795044
+   },
+   {
+    "target": "pano11472",
+    "yaw": 87.961328,
+    "pitch": 28.574458
+   }
+  ],
+  "face": 2560
+ },
+ {
+  "id": "pano36",
+  "group": "panogroup49",
+  "groupTitle": "Квартира 1",
+  "title": "Душевая комната",
+  "yaw": 45.67,
+  "pitch": -0.0,
+  "links": [
+   {
+    "target": "pano33",
+    "yaw": -117.828358,
+    "pitch": -5.403782
+   }
+  ],
+  "face": 2560
+ },
+ {
+  "id": "pano37",
+  "group": "panogroup49",
+  "groupTitle": "Квартира 1",
+  "title": "Санузел",
+  "yaw": -85.27,
+  "pitch": -0.0,
+  "links": [
+   {
+    "target": "pano33",
+    "yaw": 170.692928,
+    "pitch": -6.521759
+   }
+  ],
+  "face": 2560
+ },
+ {
+  "id": "pano31",
+  "group": "panogroup49",
+  "groupTitle": "Квартира 1",
+  "title": "Коридор 1",
+  "yaw": 19.57,
+  "pitch": -0.0,
+  "links": [
+   {
+    "target": "pano28",
+    "yaw": -70.175879,
+    "pitch": -3.913021
+   },
+   {
+    "target": "pano33",
+    "yaw": 20.66185,
+    "pitch": -3.913021
+   },
+   {
+    "target": "pano32",
+    "yaw": 125.646472,
+    "pitch": -1.677057
+   }
+  ],
+  "face": 2560
+ },
+ {
+  "id": "pano33",
+  "group": "panogroup49",
+  "groupTitle": "Квартира 1",
+  "title": "Коридор 2",
+  "yaw": 28.57,
+  "pitch": -0.0,
+  "links": [
+   {
+    "target": "pano35",
+    "yaw": 23.64011,
+    "pitch": -3.540419
+   },
+   {
+    "target": "pano34",
+    "yaw": 119.317317,
+    "pitch": -3.913021
+   },
+   {
+    "target": "pano31",
+    "yaw": -147.611159,
+    "pitch": -4.285805
+   },
+   {
+    "target": "pano36",
+    "yaw": -0.930598,
+    "pitch": -3.913021
+   },
+   {
+    "target": "pano37",
+    "yaw": -96.980401,
+    "pitch": -5.030998
+   }
+  ],
+  "face": 2560
+ },
+ {
+  "id": "pano38",
+  "group": "panogroup49",
+  "groupTitle": "Квартира 1",
+  "title": "Подъезд",
+  "yaw": 79.2,
+  "pitch": -0.0,
+  "links": [
+   {
+    "target": "pano28",
+    "yaw": 71.292601,
+    "pitch": -1.677057
+   },
+   {
+    "target": "pano39",
+    "yaw": -69.431405,
+    "pitch": -22.173843
+   }
+  ],
+  "face": 2560
+ },
+ {
+  "id": "pano44",
+  "group": "panogroup63",
+  "groupTitle": "Квартира 2",
+  "title": "Спальня/Гостиная",
+  "yaw": 60.75,
+  "pitch": -0.0,
+  "links": [
+   {
+    "target": "pano43",
+    "yaw": 77.015512,
+    "pitch": -20.507398
+   },
+   {
+    "target": "pano45",
+    "yaw": 76.123087,
+    "pitch": 6.895439
+   }
+  ],
+  "face": 2560
+ },
+ {
+  "id": "pano45",
+  "group": "panogroup63",
+  "groupTitle": "Квартира 2",
+  "title": "Спальня",
+  "yaw": 18.675,
+  "pitch": -0.9,
+  "links": [
+   {
+    "target": "pano44",
+    "yaw": -81.344522,
+    "pitch": -6.149157
+   },
+   {
+    "target": "pano47",
+    "yaw": 89.162271,
+    "pitch": -4.658396
+   },
+   {
+    "target": "pano46",
+    "yaw": 19.545128,
+    "pitch": -4.658396
+   },
+   {
+    "target": "pano11626",
+    "yaw": 127.879915,
+    "pitch": -5.030998
+   }
+  ],
+  "face": 2560
+ },
+ {
+  "id": "pano46",
+  "group": "panogroup63",
+  "groupTitle": "Квартира 2",
+  "title": "Спальня 2",
+  "yaw": 77.62,
+  "pitch": -0.0,
+  "links": [
+   {
+    "target": "pano45",
+    "yaw": 82.089007,
+    "pitch": -4.658396
+   },
+   {
+    "target": "pano47",
+    "yaw": 18.055794,
+    "pitch": -6.894361
+   }
+  ],
+  "face": 2560
+ },
+ {
+  "id": "pano43",
+  "group": "panogroup63",
+  "groupTitle": "Квартира 2",
+  "title": "Кухня/Столовая",
+  "yaw": -96.0,
+  "pitch": -0.0,
+  "links": [
+   {
+    "target": "pano44",
+    "yaw": 48.955679,
+    "pitch": -3.540419
+   },
+   {
+    "target": "pano41",
+    "yaw": -166.597741,
+    "pitch": -3.913021
+   }
+  ],
+  "face": 2560
+ },
+ {
+  "id": "pano42",
+  "group": "panogroup63",
+  "groupTitle": "Квартира 2",
+  "title": "Кухня/Столовая (Душевая)",
+  "yaw": -96.98,
+  "pitch": -0.0,
+  "links": [
+   {
+    "target": "pano44",
+    "yaw": 49.160514,
+    "pitch": -4.21272
+   },
+   {
+    "target": "pano41",
+    "yaw": -166.597741,
+    "pitch": -5.030998
+   }
+  ],
+  "face": 2560
+ },
+ {
+  "id": "pano11626",
+  "group": "panogroup63",
+  "groupTitle": "Квартира 2",
+  "title": "Душевая комната",
+  "yaw": 99.455,
+  "pitch": -0.0,
+  "links": [
+   {
+    "target": "pano45",
+    "yaw": -156.918304,
+    "pitch": -2.42236
+   }
+  ],
+  "face": 2560
+ },
+ {
+  "id": "pano41",
+  "group": "panogroup63",
+  "groupTitle": "Квартира 2",
+  "title": "Терраса 1",
+  "yaw": 69.75,
+  "pitch": -0.0,
+  "links": [
+   {
+    "target": "pano43",
+    "yaw": 52.220871,
+    "pitch": -3.829862
+   },
+   {
+    "target": "pano40",
+    "yaw": 174.974763,
+    "pitch": -9.165602
+   },
+   {
+    "target": "pano39",
+    "yaw": -85.946045,
+    "pitch": -29.918336
+   }
+  ],
+  "face": 2560
+ },
+ {
+  "id": "pano47",
+  "group": "panogroup63",
+  "groupTitle": "Квартира 2",
+  "title": "Терраса 2",
+  "yaw": 91.58,
+  "pitch": -0.0,
+  "links": [
+   {
+    "target": "pano45",
+    "yaw": -44.488084,
+    "pitch": -2.795044
+   },
+   {
+    "target": "pano11472",
+    "yaw": 158.64084,
+    "pitch": 44.125198
+   }
+  ],
+  "face": 2560
+ }
+]
